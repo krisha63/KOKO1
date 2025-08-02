@@ -1,0 +1,117 @@
+.bigfive-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.bigfive-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 40px 30px;
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+}
+
+.bigfive-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.bigfive-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.traits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.trait-box {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 16px;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.trait-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.trait-box .emoji {
+  font-size: 28px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.trait-box strong {
+  font-size: 16px;
+  display: block;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.trait-box p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* Colors for each trait */
+.openness {
+  background: #f6f0ff;
+}
+
+.conscientiousness {
+  background: #f0f6ff;
+}
+
+.extraversion {
+  background: #f0fff8;
+}
+
+.agreeableness {
+  background: #fff5f5;
+}
+
+.neuroticism {
+  background: #fffdf0;
+}
+
+.test-info {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.start-btn {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.start-btn:hover {
+  background: #333;
+}

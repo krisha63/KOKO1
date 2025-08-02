@@ -1,0 +1,112 @@
+.mbti-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  color: #00ffe7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #22284d;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 255, 231, 0.4);
+}
+
+.question-text {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.button-group button {
+  flex: 1;                   /* equal width */
+  padding: 0.5rem 1.2rem;   /* smaller height */
+  background: linear-gradient(90deg, #00ffe7 0%, #7a94ff 100%);
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 255, 231, 0.4);
+  transition: all 0.3s ease;
+  color: #111;
+}
+
+.button-group button:hover {
+  background: linear-gradient(90deg, #00ccaa 0%, #5566ff 100%);
+  box-shadow: 0 5px 15px rgba(0, 255, 231, 0.7);
+  color: white;
+  transform: scale(1.05);
+}
+
+.result-btn {
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.5rem;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #00ffe7 0%, #7a94ff 100%);
+  color: #111;
+  box-shadow: 0 3px 10px rgba(0, 255, 231, 0.4);
+  transition: all 0.3s ease;
+}
+
+.result-btn:hover {
+  background: linear-gradient(90deg, #00ccaa 0%, #5566ff 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(0, 255, 231, 0.7);
+  transform: scale(1.05);
+}
+
+.result {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.result h2 {
+  font-size: 2rem;
+  color: #00ffe7;
+}
+
+.result img {
+  margin-top: 1rem;
+  max-width: 150px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00ffe7;
+}
+
+
+.view-more-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1.2rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #00ffe7 0%, #7a94ff 100%);
+  color: #111;
+  box-shadow: 0 3px 10px rgba(0, 255, 231, 0.4);
+  transition: all 0.3s ease;
+}
+
+.view-more-btn:hover {
+  background: linear-gradient(90deg, #00ccaa 0%, #5566ff 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(0, 255, 231, 0.7);
+  transform: scale(1.05);
+}
+
+.more-info {
+  margin-top: 1rem;
+  background: rgba(0, 255, 231, 0.1);
+  padding: 1rem;
+  border-radius: 15px;
+  color: #00ffe7;
+  font-size: 1rem;
+  line-height: 1.5;
+}

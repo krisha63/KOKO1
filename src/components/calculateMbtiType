@@ -1,0 +1,21 @@
+// Simplified MBTI calculation based on averaged trait scores
+function calculateMbtiType(scores) {
+  // Just an example — you can refine based on your actual traits mapping
+
+  // Example mapping traits to MBTI dimensions:
+  // Extraversion (E) vs Introversion (I)
+  const EorI = scores.Extraversion >= 3 ? "E" : "I";
+
+  // Sensing (S) vs Intuition (N) — we'll fake with Openness here
+  const SorN = scores.Openness >= 3 ? "N" : "S";
+
+  // Thinking (T) vs Feeling (F) — let's say Agreeableness correlates with Feeling
+  const TorF = scores.Agreeableness >= 3 ? "F" : "T";
+
+  // Judging (J) vs Perceiving (P) — use Conscientiousness here
+  const JorP = scores.Conscientiousness >= 3 ? "J" : "P";
+
+  return `${EorI}${SorN}${TorF}${JorP}`;
+}
+
+export default calculateMbtiType;

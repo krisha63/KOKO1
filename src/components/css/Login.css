@@ -1,0 +1,76 @@
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+  color: #1e293b;
+}
+
+.login-box {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.login-box h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #2563eb; /* Bright blue like in Growth Tracker */
+}
+
+.login-box p {
+  font-size: 1rem;
+  margin-bottom: 25px;
+  color: #64748b; /* Soft gray */
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #3b82f6, #9333ea);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.login-box button:hover {
+  background: linear-gradient(to right, #2563eb, #7e22ce);
+}
+
+.alt-login {
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+.alt-login span {
+  color: #ec4899;
+  cursor: pointer;
+  font-weight: bold;
+}

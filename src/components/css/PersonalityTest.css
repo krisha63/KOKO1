@@ -1,0 +1,184 @@
+/* src/pages/css/PersonalityTest.css */
+
+.test-container {
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 40px;
+  border-radius: 12px;
+  background: linear-gradient(to right, #1c1c3c, #2a2a5a);
+  color: #f1f1f1;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.test-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #90caf9;
+}
+
+.test-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.question-block {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+}
+
+.question {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.options {
+  display: flex;
+  gap: 20px;
+}
+
+.option-btn {
+  padding: 10px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background: #3949ab;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option-btn:hover,
+.option-btn.selected {
+  background: #5c6bc0;
+}
+
+.submit-btn {
+  margin-top: 30px;
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.result-block {
+  text-align: center;
+  padding: 40px;
+}
+
+.result {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #82b1ff;
+}
+
+
+
+.option-btn {
+  padding: 10px 18px;
+  font-size: 16px;
+  border: 1px solid #4f5b93;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #cfd8dc;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+.option-btn:hover {
+  background: rgba(100, 181, 246, 0.15);
+  border-color: #64b5f6;
+  color: #ffffff;
+}
+
+.option-btn.selected {
+  background: #64b5f6;
+  color: #fff;
+  border-color: #64b5f6;
+}
+
+.submit-btn {
+  margin-top: 30px;
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background: linear-gradient(to right, #5c6bc0, #7986cb);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(92, 107, 192, 0.3);
+}
+
+.submit-btn:hover {
+  background: linear-gradient(to right, #7986cb, #9fa8da);
+  box-shadow: 0 6px 18px rgba(92, 107, 192, 0.5);
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: #3f3f66;
+  color: #bbb;
+}
+
+
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  background-color: #646cffaa;
+  text-align: center;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.dashboard-container h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.button-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.button-wrapper button {
+  padding: 14px 30px;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 2px solid #ffffff55;
+  border-radius: 8px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+  width: 240px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.button-wrapper button:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-color: #fff;
+  transform: translateY(-2px);
+}
+

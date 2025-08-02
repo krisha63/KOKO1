@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: #f0f4ff;  
+  color: #1a1a2e;
+}
+
+/* Wrapper */
+.feedback-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  background: #f0f4ff;
+}
+
+/* Feedback Card */
+.feedback-section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px 20px;
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.6s ease-out;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border: 1px solid #eaeaea;
+}
+
+/* Heading */
+.feedback-section h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #00ffd0, #8e7fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Questions */
+.question {
+  margin-top: 15px;
+  font-size: 1rem;
+}
+
+.question label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Inputs */
+select,
+textarea {
+  width: 100%;
+  background: #f9f9ff;
+  border: 1px solid #ccc;
+  color: #333;
+  font-size: 1rem;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-top: 6px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+select:focus,
+textarea:focus {
+  border-color: #6ab4ff;
+  box-shadow: 0 0 4px rgba(106, 180, 255, 0.3);
+}
+
+textarea {
+  min-height: 80px;
+}
+
+/* Stars */
+.stars {
+  display: flex;
+  gap: 8px;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+  color: #ccc;
+  justify-content: flex-start;
+  margin-top: 8px;
+}
+
+.star.selected {
+  color: #f7b500;
+  transform: scale(1.1);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(to right, #00ffd0, #8e7fff);
+  border: none;
+  border-radius: 30px;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #8e7fff, #00ffd0);
+  box-shadow: 0 0 12px #00ffd0aa;
+  transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

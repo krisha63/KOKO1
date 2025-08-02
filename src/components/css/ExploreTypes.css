@@ -1,0 +1,97 @@
+.explore-container {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #2c3e50;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.intro-text {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.mbti-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  padding: 15px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.mbti-card {
+  background-color: #3498db;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.mbti-card:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+.mbti-details {
+  max-width: 420px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.mbti-details h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.mbti-details p {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.mbti-details img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.placeholder-text {
+  color: #888;
+  font-style: italic;
+}
+
+/* Add this to the bottom of your existing ExploreTypes.css */
+
+.traits-container {
+  margin: 15px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.trait-tag {
+  background-color: #e1ecf4;
+  color: #0366d6;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
